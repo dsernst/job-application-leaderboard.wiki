@@ -46,3 +46,54 @@ returns:
   ]
 }
 ```
+
+---------------------
+
+### GET the tasks in a project:
+
+`curl -u API_KEY: https://app.asana.com/api/1.0/projects/29918323866112/tasks`
+
+returns:
+
+```json
+{
+  "data":[
+    {
+      "id":29918323866114,
+      "name":"heres a task"
+    },
+    {
+      "id":29918323866116,
+      "name":"and this task"
+    },
+    {
+      "id":29918323866118,
+      "name":"hello world"
+    },
+    {
+      "id":29918323866120,
+      "name":"and another task"
+    },
+    {
+      "id":29918323866122,
+      "name":"section header:"
+    },
+    {
+      "id":29918323866124,
+      "name":"and within the section header"
+    },
+    {
+      "id":29918323866126,
+      "name":"a second within the section header"
+    },
+    {
+      "id":29918323866128,
+      "name":"2ndSectionHeader:"
+    },
+    {
+      "id":29918323866130,
+      "name":"within the 2nd section header"
+    }
+  ]
+}
+```
