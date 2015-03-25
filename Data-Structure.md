@@ -11,3 +11,5 @@ db.march15 = {
 ```
 
 The `score` field is a running sum so that we can diff each day to see how many new applications they did that day.
+
+One way to grab the data would be to have a cronjob run at 5pm or so each day to parse out and insert the new data into the db.
